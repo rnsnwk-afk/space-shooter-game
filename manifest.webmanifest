@@ -1,0 +1,18 @@
+{
+  "name": "Рейд — космический шутер",
+  "short_name": "Рейд",
+  "description": "Космический шутер: пять секторов, пять боссов, девять улучшений на выбор. Корабль ведёте одним пальцем.",
+  "lang": "ru",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0a5f7c",
+  "theme_color": "#0a5f7c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

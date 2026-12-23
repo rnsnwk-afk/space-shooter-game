@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Рейд — космический шутер</title>
+<meta name="claude:search" content="Космический шутер в браузере: корабль стреляет сам, вы уклоняетесь и собираете кристаллы. Пять ярких секторов, шесть видов врагов, пять боссов со своими приёмами, после каждого сектора одно из девяти улучшений на выбор.">
+<meta name="description" content="Космический шутер: пять секторов, пять боссов, девять улучшений на выбор. Корабль ведёте одним пальцем.">
+<meta property="og:title" content="Рейд — космический шутер">
+<meta property="og:description" content="Космический шутер: пять секторов, пять боссов, девять улучшений на выбор. Корабль ведёте одним пальцем.">
+<meta name="theme-color" content="#0a5f7c">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@800&display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="play.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main class="view">
+<canvas aria-label="Поле боя: ведите пальцем"></canvas>
+<div class="way" aria-hidden="true"><i></i></div>
+<header class="hud"><div class="box1"><span class="pts">0</span><span class="hp" role="img"></span></div><span class="sp"></span><button type="button" class="ib" id="sound"></button><button type="button" class="ib" id="pause"></button></header>
+<span class="combo" aria-hidden="true"></span>
+<button type="button" id="nova" aria-label="Волна: убирает все пули">ВОЛНА</button>
+<section class="cover" hidden></section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
